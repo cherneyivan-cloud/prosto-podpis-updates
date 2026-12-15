@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.2.4",
+  "version": "1.2.5",
+  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.2.5",
   "setup": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/latest/download/ProstoPodpis-Setup.exe",
-  "notes": "Проверка обновлений: свежий манифест через GitHub API, корректная строка версии."
+  "notes": "Самоподписанные сертификаты (subject == issuer) скрыты при загрузке из хранилища; переключатель «Скрыть самоподписанные» на экране «Сертификаты»."
 }
