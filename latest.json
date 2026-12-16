@@ -1,6 +1,6 @@
 {
-  "version": "1.2.8",
-  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.2.8",
+  "version": "1.2.9",
+  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.2.9",
   "setup": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/latest/download/ProstoPodpis-Setup.exe",
-  "notes": "Простая версия для компьютеров без видеокарты (программный рендеринг), автоматическое предложение переключиться при ошибке OpenGL/DirectX, выбор режима графики в настройках."
+  "notes": "Исправлен атрибут signingCertificateV2 (IssuerSerial/GeneralNames) — подписи корректно разбираются строгими парсерами (BouncyCastle) и принимаются на platformaexpert.ru. Подписи старых версий нужно переподписать."
 }
