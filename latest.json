@@ -1,6 +1,6 @@
 {
-  "version": "1.2.7",
-  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.2.7",
+  "version": "1.2.8",
+  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.2.8",
   "setup": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/latest/download/ProstoPodpis-Setup.exe",
-  "notes": "Запуск на чистых Windows 10 (статический C-рантайм, запасной рендерер DirectX), светлая тема."
+  "notes": "Простая версия для компьютеров без видеокарты (программный рендеринг), автоматическое предложение переключиться при ошибке OpenGL/DirectX, выбор режима графики в настройках."
 }
