@@ -1,6 +1,6 @@
 {
-  "version": "1.3.5",
-  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.3.5",
+  "version": "1.3.6",
+  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.3.6",
   "setup": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/latest/download/ProstoPodpis-Setup.exe",
-  "notes": "Кнопка «Проверить на сайте e-trust.gosuslugi.ru» автоматически загружает документ и подпись из сопоставленных пар и запускает проверку на сайте."
+  "notes": "Исправлено переполнение списков документов и подписей за пределы карточки в окне «Проверка ЭП»."
 }
