@@ -1,6 +1,6 @@
 {
-  "version": "1.3.3",
-  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.3.3",
+  "version": "1.3.4",
+  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.3.4",
   "setup": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/latest/download/ProstoPodpis-Setup.exe",
-  "notes": "В окне «Проверка ЭП» показывается ФИО подписавшего и причина ошибки (например, документ изменён после подписания); добавлена кнопка «Переименовать ФИО+sig»."
+  "notes": "В окне «Проверка ЭП» добавлена кнопка «Проверить на сайте e-trust.gosuslugi.ru» — открывает https://e-trust.gosuslugi.ru/check/sign."
 }
