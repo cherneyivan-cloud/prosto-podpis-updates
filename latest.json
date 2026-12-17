@@ -1,6 +1,6 @@
 {
-  "version": "1.3.6",
-  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.3.6",
+  "version": "1.3.7",
+  "url": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/tag/v1.3.7",
   "setup": "https://github.com/cherneyivan-cloud/prosto-podpis/releases/latest/download/ProstoPodpis-Setup.exe",
-  "notes": "Исправлено переполнение списков документов и подписей за пределы карточки в окне «Проверка ЭП»."
+  "notes": "Исправлена проверка PEM-подписей (-----BEGIN CMS-----): раньше выдавалась ошибка Base64Error, хотя подпись валидна."
 }
